@@ -1,0 +1,48 @@
+{
+  "name": "@kaipanjian/orderflow-a-share-js",
+  "version": "1.0.0",
+  "description": "Zero-dependency pure JavaScript China A-share Order Flow Web engine, 3-Tier LOD HTML5 Canvas footprint & intraday 3s big-order ball renderer, 20-day ex-dividend forward-adjusted Split Volume Profile aggregator, and closing 5-level book replay.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./src/orderflow-engine.mjs",
+    "./painter": "./src/orderflow-canvas-painter.mjs",
+    "./presentation": "./src/orderflow-presentation.mjs",
+    "./live-book": "./src/orderflow-live-book.mjs",
+    "./macro": "./src/orderflow-macro-aggregator.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "orderflow",
+    "order-flow",
+    "footprint-chart",
+    "volume-profile",
+    "market-profile",
+    "a-share",
+    "china-stock",
+    "tick-data",
+    "cvd",
+    "delta",
+    "bookmap",
+    "quant",
+    "canvas",
+    "javascript"
+  ],
+  "homepage": "https://kaipanjian.cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaipanjian/orderflow-a-share-js.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
